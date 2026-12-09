@@ -1,0 +1,140 @@
+/* Scam Saver — plain CSS, no frameworks, no external fonts */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background: #fff;
+}
+a { color: #0b5cad; }
+a:hover, a:focus { text-decoration-thickness: 2px; }
+img { max-width: 100%; height: auto; }
+
+/* Header / nav */
+.site-header { background: #10243e; }
+.site-header nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  align-items: baseline;
+}
+.site-header a { color: #fff; text-decoration: none; font-size: 0.98rem; }
+.site-header a:hover, .site-header a:focus { text-decoration: underline; }
+.site-header .brand { font-size: 1.35rem; font-weight: 800; margin-right: 0.5rem; }
+
+/* Layout */
+main { max-width: 960px; margin: 0 auto; padding: 1rem 1rem 2.5rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0.6rem 0 0.5rem; }
+h2 { font-size: 1.35rem; margin: 1.8rem 0 0.5rem; }
+h3 { font-size: 1.15rem; margin: 1.2rem 0 0.3rem; }
+p { margin: 0.5rem 0; }
+ul, ol { padding-left: 1.3rem; }
+li { margin: 0.35rem 0; }
+.standfirst { font-size: 1.15rem; color: #333; }
+
+/* Hero */
+.hero {
+  background: #f2f6fb;
+  border: 1px solid #d6e2ef;
+  border-left: 6px solid #c0392b;
+  padding: 1.2rem 1.3rem;
+  margin: 0.5rem 0 1.5rem;
+}
+.hero h1 { margin-top: 0; }
+.hero p.lead { font-size: 1.15rem; }
+.stats {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.8rem;
+}
+.stats li {
+  background: #fff;
+  border: 1px solid #d6e2ef;
+  padding: 0.8rem;
+  margin: 0;
+}
+.stats .figure { display: block; font-size: 1.7rem; font-weight: 800; color: #c0392b; line-height: 1.15; }
+.stats .source { display: block; font-size: 0.85rem; color: #555; margin-top: 0.3rem; }
+
+/* Cards / category grid */
+.card-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.9rem;
+}
+.card-grid li { margin: 0; }
+.card-grid a {
+  display: block;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d6e2ef;
+  background: #f9fbfd;
+  text-decoration: none;
+  color: #1a1a1a;
+}
+.card-grid a:hover, .card-grid a:focus { border-color: #0b5cad; }
+.card-grid a strong { display: block; font-size: 1.1rem; color: #0b5cad; }
+.card-grid a span { font-size: 0.95rem; color: #444; }
+
+/* Article list on category pages */
+.article-list { list-style: none; padding: 0; }
+.article-list li {
+  border: 1px solid #d6e2ef;
+  background: #f9fbfd;
+  padding: 0.9rem 1rem;
+  margin: 0 0 0.8rem;
+}
+.article-list a { font-size: 1.1rem; font-weight: 700; }
+.article-list p { margin: 0.3rem 0 0; color: #333; }
+
+/* Checklists */
+.checklist { background: #f6fbf3; border: 1px solid #cfe3c2; padding: 0.2rem 1.1rem 1rem; }
+.checklist li { margin: 0.5rem 0; }
+
+/* Scammed box */
+.scammed-box {
+  background: #fdf2f2;
+  border: 2px solid #c0392b;
+  padding: 0.8rem 1.1rem;
+  margin: 1.8rem 0 0;
+}
+.scammed-box h2 { margin-top: 0; color: #c0392b; }
+
+/* Featured / story lists */
+.featured-box { background: #f2f6fb; border: 1px solid #d6e2ef; padding: 0.8rem 1.1rem; }
+.story-list li { margin: 0.6rem 0; }
+.story-list .date { font-weight: 700; }
+
+/* Footer */
+.site-footer {
+  background: #10243e;
+  color: #fff;
+  padding: 1.4rem 1rem 1.8rem;
+  font-size: 0.95rem;
+}
+.site-footer p { max-width: 960px; margin: 0.5rem auto; }
+.site-footer nav {
+  max-width: 960px;
+  margin: 0.5rem auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+}
+.site-footer a { color: #bcd7f5; }
+
+@media (max-width: 600px) {
+  body { font-size: 1rem; }
+  h1 { font-size: 1.55rem; }
+  .stats .figure { font-size: 1.45rem; }
+}
